@@ -1,0 +1,15 @@
+interface:
+  display_name: Model From Concept
+  short_description: Build 3D models, compare details, and correct mismatches
+  default_prompt: Use $model-from-concept to build an editable 3D model from my references,
+    correct visible mismatches, and ask me a focused question after each completed
+    stage.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
